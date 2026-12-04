@@ -1,0 +1,4 @@
+Hello GitHub!
+
+This is my first commit in the feature1 branch.
+I am learning Git and GitHub using VS Code.
